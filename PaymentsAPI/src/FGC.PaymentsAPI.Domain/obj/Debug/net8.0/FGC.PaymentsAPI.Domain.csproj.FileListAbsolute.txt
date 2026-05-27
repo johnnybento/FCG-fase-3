@@ -1,0 +1,11 @@
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\bin\Debug\net8.0\FGC.PaymentsAPI.Domain.deps.json
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\bin\Debug\net8.0\FGC.PaymentsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\bin\Debug\net8.0\FGC.PaymentsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\refint\FGC.PaymentsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\FGC.PaymentsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Domain\obj\Debug\net8.0\ref\FGC.PaymentsAPI.Domain.dll

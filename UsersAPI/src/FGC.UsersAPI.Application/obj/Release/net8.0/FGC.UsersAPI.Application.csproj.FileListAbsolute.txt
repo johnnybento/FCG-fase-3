@@ -1,0 +1,17 @@
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.UsersAPI.Application.deps.json
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.UsersAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.UsersAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.UsersAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.UsersAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.csproj.AssemblyReference.cache
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.User.392B8FB1.Up2Date
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\refint\FGC.UsersAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\FGC.UsersAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\obj\Release\net8.0\ref\FGC.UsersAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.Contracts.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Application\bin\Release\net8.0\FGC.Contracts.pdb

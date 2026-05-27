@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sqlserver-config
+data:
+  accept.eula: "Y"
+  mssql.tcp.port: "1433"

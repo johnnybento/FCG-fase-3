@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payments-api-config
+data:
+  DOTNET_ENVIRONMENT: "Development"
+  RabbitMQ__Host: "rabbitmq"
+  RabbitMQ__VirtualHost: "/"
+  RabbitMQ__OrderPlacedQueue: "order-placed-queue"
+  RabbitMQ__OrderPlacedEntityName: "order-placed"
+  RabbitMQ__PaymentProcessedEntityName: "payment-processed"
+  Services__UsersApiUrl: "http://users-api"
+  Services__CatalogApiUrl: "http://catalog-api"
+  Services__PaymentsApiUrl: "http://payments-api"
+  Services__NotificationsApiUrl: "http://notifications-api"

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FGC.UsersAPI.Domain/1.0.0": {
+        "runtime": {
+          "FGC.UsersAPI.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FGC.UsersAPI.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

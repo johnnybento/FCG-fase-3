@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rabbitmq-config
+data:
+  amqp.port: "5672"
+  management.port: "15672"
+  virtual.host: "/"

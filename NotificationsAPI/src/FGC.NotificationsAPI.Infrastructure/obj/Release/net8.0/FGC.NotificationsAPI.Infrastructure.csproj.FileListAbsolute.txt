@@ -1,0 +1,17 @@
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Infrastructure.deps.json
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Infrastructure.pdb
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.Noti.7BE1A744.Up2Date
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\refint\FGC.NotificationsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\FGC.NotificationsAPI.Infrastructure.pdb
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\obj\Release\net8.0\ref\FGC.NotificationsAPI.Infrastructure.dll
+c:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Domain.dll
+c:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Infrastructure\bin\Release\net8.0\FGC.NotificationsAPI.Domain.pdb

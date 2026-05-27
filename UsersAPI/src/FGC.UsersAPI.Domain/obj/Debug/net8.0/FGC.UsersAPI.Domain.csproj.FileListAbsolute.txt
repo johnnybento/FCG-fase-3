@@ -1,0 +1,11 @@
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\bin\Debug\net8.0\FGC.UsersAPI.Domain.deps.json
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\bin\Debug\net8.0\FGC.UsersAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\bin\Debug\net8.0\FGC.UsersAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\refint\FGC.UsersAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\FGC.UsersAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\UsersAPI\src\FGC.UsersAPI.Domain\obj\Debug\net8.0\ref\FGC.UsersAPI.Domain.dll

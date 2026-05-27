@@ -1,0 +1,62 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kong-declarative-config
+data:
+  kong.yml: |
+    _format_version: "3.0"
+    _transform: true
+
+    consumers:
+      - username: fcg-users
+        jwt_secrets:
+          - key: "FGC-UsersAPI"
+            algorithm: HS256
+            secret: "b4JfGS73PoEN+w0l7T8edE5HI64ofqJZ3IDsp2nRd+o="
+
+    services:
+      # Rotas publicas do UsersAPI (login e cadastro sem JWT)
+      - name: users-public
+        url: http://users-api:80
+        routes:
+          - name: users-auth-route
+            paths:
+              - /api/auth
+            methods: [POST]
+            strip_path: false
+          - name: users-register-route
+            paths:
+              - ~/api/users$
+            methods: [POST]
+            strip_path: false
+
+      # Rotas protegidas do UsersAPI (requerem JWT)
+      - name: users-private
+        url: http://users-api:80
+        routes:
+          - name: users-private-route
+            paths:
+              - /api/users
+            methods: [GET, PUT, DELETE, PATCH]
+            strip_path: false
+        plugins:
+          - name: jwt
+
+      # Todas as rotas do CatalogAPI (requerem JWT)
+      - name: catalog-service
+        url: http://catalog-api:80
+        routes:
+          - name: catalog-games-route
+            paths:
+              - /api/games
+            strip_path: false
+          - name: catalog-purchases-route
+            paths:
+              - /api/purchases
+            strip_path: false
+          - name: catalog-library-route
+            paths:
+              - /api/library
+            strip_path: false
+        plugins:
+          - name: jwt

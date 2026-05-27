@@ -1,0 +1,15 @@
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\bin\Debug\net8.0\FGC.PaymentsAPI.Application.deps.json
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\bin\Debug\net8.0\FGC.PaymentsAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\bin\Debug\net8.0\FGC.PaymentsAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\bin\Debug\net8.0\FGC.PaymentsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\bin\Debug\net8.0\FGC.PaymentsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.csproj.AssemblyReference.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.Paym.A7F32B23.Up2Date
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\refint\FGC.PaymentsAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\FGC.PaymentsAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Application\obj\Debug\net8.0\ref\FGC.PaymentsAPI.Application.dll

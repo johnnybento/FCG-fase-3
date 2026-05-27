@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Rre1AITPlpk=",
+  "success": true,
+  "projectFilePath": "C:\\Git\\FCG\\FCG Microservicos\\PaymentsAPI\\src\\FGC.PaymentsAPI.Application\\FGC.PaymentsAPI.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\johnn\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

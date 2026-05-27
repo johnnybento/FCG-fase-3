@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FGC.NotificationsAPI.API</RootNamespace>
+    <UserSecretsId>dotnet-FGC.NotificationsAPI.API-79bf71f3-fc2c-4312-bc33-e51aad5f4535</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FGC.NotificationsAPI.Infrastructure\FGC.NotificationsAPI.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

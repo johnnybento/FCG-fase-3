@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: notifications-api-config
+data:
+  DOTNET_ENVIRONMENT: "Development"
+  RabbitMQ__Host: "rabbitmq"
+  RabbitMQ__VirtualHost: "/"
+  RabbitMQ__UserCreatedQueue: "user-created-queue"
+  RabbitMQ__UserCreatedEntityName: "user-created"
+  RabbitMQ__PaymentProcessedQueue: "payment-processed-notifications-queue"
+  RabbitMQ__PaymentProcessedEntityName: "payment-processed"
+  Services__UsersApiUrl: "http://users-api"
+  Services__CatalogApiUrl: "http://catalog-api"
+  Services__PaymentsApiUrl: "http://payments-api"
+  Services__NotificationsApiUrl: "http://notifications-api"

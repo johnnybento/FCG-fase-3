@@ -1,0 +1,17 @@
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Infrastructure.deps.json
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Infrastructure.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Application.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Application.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\bin\Release\net8.0\FGC.PaymentsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.Paym.700742D5.Up2Date
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\refint\FGC.PaymentsAPI.Infrastructure.dll
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\FGC.PaymentsAPI.Infrastructure.pdb
+C:\Git\FCG\FCG Microservicos\PaymentsAPI\src\FGC.PaymentsAPI.Infrastructure\obj\Release\net8.0\ref\FGC.PaymentsAPI.Infrastructure.dll

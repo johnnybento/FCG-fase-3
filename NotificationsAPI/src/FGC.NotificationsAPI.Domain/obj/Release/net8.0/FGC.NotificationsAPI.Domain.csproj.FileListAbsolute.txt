@@ -1,0 +1,11 @@
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\bin\Release\net8.0\FGC.NotificationsAPI.Domain.deps.json
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\bin\Release\net8.0\FGC.NotificationsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\bin\Release\net8.0\FGC.NotificationsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\refint\FGC.NotificationsAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\FGC.NotificationsAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\NotificationsAPI\src\FGC.NotificationsAPI.Domain\obj\Release\net8.0\ref\FGC.NotificationsAPI.Domain.dll
